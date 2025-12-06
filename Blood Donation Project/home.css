@@ -1,0 +1,317 @@
+* {
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+}
+
+.header-section {
+    height: auto;
+    margin: 0;
+    position: sticky;
+    box-sizing: border-box;
+}
+
+.mynavbar>ul {
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: red;
+
+}
+
+.mynavbar li a {
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+}
+
+.search-container {
+    position: relative;
+
+}
+
+.search-input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    width: 300px;
+    background-color: lightgrey;
+    border: 1px solid;
+}
+
+.fa-search {
+    position: absolute;
+    right: 10px;
+    top: 25%;
+    font-size: 34px;
+    color: gray;
+
+}
+
+.fa-user {
+    font-size: 24px;
+    position: absolute;
+    right: 30px;
+    top: 40px;
+    color: red;
+
+}
+
+input::placeholder {
+    font-size: 1.5em;
+    color: darkgray;
+    font-weight: bolder;
+}
+
+
+
+
+.donate {
+    display: flex;
+    background-image: linear-gradient(to right, gray, white, gray);
+    justify-content: flex-start;
+    text-transform: capitalize;
+    align-items: center;
+}
+
+.image-sec {
+    width: 65%;
+    overflow: hidden;
+}
+
+.image-sec>img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+    outline: none;
+}
+
+.content {
+    width: 40%;
+    font-size: 18px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.content>a {
+    text-decoration: none;
+
+    background-color: red;
+    color: white;
+    margin: auto;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+
+.services {
+    display: flex;
+    text-align: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    gap: 30px;
+    max-width: 1100px;
+    text-align: center;
+    margin: auto;
+    text-transform: capitalize;
+}
+
+.ser {
+    height: 200px;
+    width: 250px;
+    box-shadow: 5px 12px 12px rgba(0, 0, 0, 0.267);
+    border-radius: 10px;
+    border-left: 0.5px solid lightgray;
+    margin-top: 30px;
+}
+
+.text {
+    width: 83%;
+    line-height: 35px;
+    font-size: 20px;
+    padding: 20px;
+}
+
+
+.blood {
+    display: flex;
+    text-transform: capitalize;
+
+
+}
+
+.one {
+    background-color: red;
+    padding: 19px;
+    margin-bottom: 50px;
+    color: white;
+
+}
+
+.flex>p {
+    font-weight: 300;
+    font-size: 16px;
+}
+
+.organtissuedonation {
+    text-align: center;
+    text-transform: capitalize;
+
+}
+
+
+.grid {
+    display: flex;
+    justify-content: space-around;
+    margin: 90px 20px 50px 20px;
+}
+
+.g {
+    width: 409px;
+    position: relative;
+    box-sizing: border-box;
+    background-color: #f9f9f9;
+    border: 4px solid gray;
+
+
+}
+
+.top-center-element {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid gray;
+
+
+}
+
+.top-center-element img {
+    width: 80px;
+    height: 80px;
+    display: block;
+    border-radius: 50%;
+    object-fit: fill;
+}
+
+.main-content>h2 {
+    text-align: center;
+    margin: 80px 20px 10px 20px;
+
+}
+
+.main-content>p {
+    text-transform: none;
+    text-align: center;
+    padding: 20px 50px 40px 50px;
+    line-height: 25px;
+    width: 70%;
+}
+
+
+
+.footer-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: red;
+    color: white;
+    padding: 30px;
+    line-height: 50px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.footer-head {
+    height: 300px;
+    flex: 0 0 calc(20% - 10px);
+
+}
+
+.footer-head>h1 {
+    font-size: 25px;
+}
+
+hr {
+    width: 95%;
+    margin: 0 auto;
+}
+
+.copy {
+    font-size: 20px;
+    margin-right: 200px;
+}
+
+.icons i {
+    padding: 20px;
+    font-size: 40px;
+}
+
+.foot-child {
+    font-size: 20px;
+    width: 100%;
+}
+
+@media (max-width:576px) {
+    .mynavbar>ul {
+        display: flex;
+        flex-direction: column;
+        
+    }
+
+}
+
+
+@media(max-width:576px) {
+    .footer-container {
+        flex-direction: column;
+    }
+}
+
+@media(max-width:576px) {
+    .donate {
+        flex-direction: column;
+    }
+}
+
+@media(max-width:576px) {
+    .services {
+        flex-direction: column;
+        width: 50%;
+    }
+}
+
+@media(max-width:576px) {
+    .blood {
+        flex-direction: column;
+        margin: auto;
+    }
+}
+
+@media(max-width:576px)
+{
+    .organtissuedonation
+    {
+        margin: auto;
+    }
+}
+
+@media(max-width:576px)
+{
+    .grid
+    {
+        flex-direction: column;
+        gap: 80px;
+    }
+}
+

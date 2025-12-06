@@ -1,0 +1,275 @@
+* {
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+}
+
+.header-section {
+    height: auto;
+    margin: 0;
+    position: sticky;
+    box-sizing: border-box;
+}
+
+.mynavbar>ul {
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: red;
+
+}
+
+.mynavbar li a {
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+}
+
+.search-container {
+    position: relative;
+
+}
+
+.search-input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    width: 300px;
+    background-color: lightgrey;
+    border: 1px solid;
+}
+
+.fa-search {
+    position: absolute;
+    right: 10px;
+    top: 25%;
+    font-size: 34px;
+    color: gray;
+
+}
+
+.fa-user {
+    font-size: 24px;
+    position: absolute;
+    right: 30px;
+    top: 40px;
+    color: red;
+
+}
+
+input::placeholder {
+    font-size: 1.5em;
+    color: darkgray;
+    font-weight: bolder;
+}
+
+
+
+.main {
+    /* background-image: url("images/istockphoto-1479300982-2048x2048.jpg");
+ background-position:top;
+ background-size:cover;
+ background-clip: border-box;
+  background-color:gray;
+  background-repeat: no-repeat; */
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    /* Establish a positioning context for the pseudo-element */
+    /* height: 100vh; */
+    /* Set desired dimensions */
+    overflow: hidden;
+}
+
+.main::before {
+
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url("images/istockphoto-1479300982-2048x2048.jpg");
+    background-size: cover;
+    background-position: top;
+
+    filter: blur(3px);
+
+    z-index: -1;
+
+}
+
+.flex {
+    color: white;
+    padding: 80px;
+    margin-bottom: 0;
+    position: relative;
+}
+
+.flex1 {
+    background-color: rgba(0, 128, 0, 0.32);
+    color: white;
+    padding: 80px;
+    margin-bottom: 50px;
+}
+.flex2
+{ 
+    background-color:maroon;
+    color: white;
+    padding: 80px;
+    margin-bottom: 50px;
+
+}
+
+.flex>h1 {
+    border-bottom: 1px solid white;
+    padding-bottom: 30px;
+}
+
+.flex1>h1 {
+    border-bottom: 1px solid white;
+    padding-bottom: 30px;
+
+}
+.flex2>h1
+{
+     border-bottom: 1px solid white;
+    padding-bottom: 30px;
+}
+
+.inner {
+    border: 1px solid white;
+    border-radius: 15px;
+    padding: 30px;
+    margin-top: 30px;
+    text-transform: capitalize;
+    font-size: 20px;
+    font-weight: 350;
+}
+.inner1
+{
+    background-color:#33333371;
+}
+.inner2
+{
+    background-color:#3333339c; ;
+}
+.inner3
+{
+    background-color:#333333e2; ;
+}
+.button-group {
+    display: flex;
+    margin: 30px;
+    gap: 50px;
+
+}
+
+.button-group>button {
+    padding: 18px 40px 18px 40px;
+    font-size: 20px;
+    color: white;
+    border-radius: 10px;
+
+}
+
+.button-group>a {
+    text-decoration: none;
+    color: white;
+    text-align: center;
+    background-color: red;
+    border-radius: 10px;
+    overflow: hidden;
+
+}
+
+.button-group>a>img {
+    height: 55px;
+}
+
+.link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 0 20px 0 20px;
+    font-size: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footer-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: red;
+    color: white;
+    padding: 30px;
+    line-height: 50px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.footer-head {
+    height: 300px;
+    flex: 0 0 calc(20% - 10px);
+
+}
+
+.footer-head>h1 {
+    font-size: 25px;
+}
+
+hr {
+    width: 95%;
+    margin: 0 auto;
+}
+
+.copy {
+    font-size: 20px;
+    margin-right: 200px;
+}
+
+.icons i {
+    padding: 20px;
+    font-size: 40px;
+}
+
+.foot-child {
+    font-size: 20px;
+    width: 100%;
+}
+
+@media (max-width:576px) {
+    .mynavbar>ul {
+        display: flex;
+        flex-direction: column;
+
+    }
+
+}
+
+
+@media(max-width:576px) {
+    .footer-container {
+        flex-direction: column;
+    }
+}
+
+@media(max-width:576px) {
+    .button-group {
+        display: flex;
+        flex-direction: column;
+  }
+}
